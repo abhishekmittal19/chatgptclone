@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sidebar with Sticky Header</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="h-screen">
+    <div class="flex h-full">
+      <!-- Sidebar -->
+      <div class="w-[20vw] bg-[#f9f9f9] flex flex-col overflow-y-auto">
+        <!-- Sticky Header -->
+        <div class="sticky top-0 border-b bg-[#f9f9f9] p-4 shadow z-10">
+          <ul class="mb-2 pb-5 flex justify-between">
+            <li><img src="./ChatGPT-Logo.webp" class="w-5" alt="" /></li>
+            <li><img src="./sidebar.png" class="w-5" alt="" /></li>
+          </ul>
+          <ul class="space-y-3">
+            <li class="space-x-2">
+              <span><i class="fa-solid fa-pen-to-square"></i></span>
+              <span>New Chats</span>
+            </li>
+            <li class="space-x-2">
+              <span><i class="fa-solid fa-magnifying-glass"></i></span>
+              <span>Search chats</span>
+            </li>
+            <li class="space-x-2">
+              <span><i class="fa-solid fa-photo-film"></i></span>
+              <span>Library</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Scrollable Items -->
+        <div class="flex-1 p-4">
+          <ul class="text-sm space-y-4">
+            <li>Hello! How are you?</li>
+            <li>Can you help me with my project?</li>
+            <li>What's the weather like today?</li>
+            <li>Tell me a joke.</li>
+            <li>Recommend a movie for tonight.</li>
+            <li>How do I cook pasta?</li>
+            <li>Explain quantum physics simply.</li>
+            <li>Give me a motivational quote.</li>
+            <li>What's the latest news?</li>
+            <li>Suggest a good book to read.</li>
+            <li>How do I improve my coding skills?</li>
+            <li>Teach me some Python basics.</li>
+            <li>What is AI?</li>
+            <li>What's 2 + 2?</li>
+            <li>Who is Elon Musk?</li>
+            <li>How do I meditate?</li>
+            <li>Tips for learning faster?</li>
+            <li>Best exercises for beginners.</li>
+            <li>How to bake a cake?</li>
+            <li>What is blockchain?</li>
+            <li>Translate 'Hello' to French.</li>
+            <li>What's the capital of Japan?</li>
+            <li>Give me a fun fact.</li>
+            <li>How do I sleep better?</li>
+            <li>Explain relativity in simple terms.</li>
+            <li>What's the meaning of life?</li>
+            <li>How to start a blog?</li>
+            <li>Best coding resources online.</li>
+            <li>Tips for public speaking.</li>
+            <li>How to draw a cat?</li>
+            <li>What's a haiku?</li>
+            <li>Give me a riddle.</li>
+            <li>What's the fastest animal?</li>
+            <li>How to plant a tree?</li>
+            <li>Tips for saving money.</li>
+            <li>How to play guitar?</li>
+            <li>Explain climate change.</li>
+            <li>What's the time in London?</li>
+            <li>Best productivity apps.</li>
+            <li>How to stay motivated?</li>
+            <li>Write a short story.</li>
+            <li>How to learn Spanish?</li>
+            <li>What's the tallest building?</li>
+            <li>How to knit a scarf?</li>
+            <li>Best pizza recipes.</li>
+            <li>Tips for a healthy diet.</li>
+            <li>How to make coffee?</li>
+            <li>Explain deep learning.</li>
+            <li>Fun science experiments.</li>
+            <li>Best TV shows to watch.</li>
+            <li>How to start jogging?</li>
+            <li>Explain photosynthesis.</li>
+            <li>Best places to travel.</li>
+            <li>How to code a website?</li>
+            <li>Tips for stress relief.</li>
+            <li>How to draw a tree?</li>
+            <li>What's cryptocurrency?</li>
+            <li>How to bake cookies?</li>
+            <li>Fun facts about space.</li>
+            <li>Best workout routines.</li>
+            <li>How to write a resume?</li>
+            <li>Tips for learning math.</li>
+            <li>How to clean a room fast?</li>
+            <li>Fun games to play at home.</li>
+            <li>How to make lemonade?</li>
+            <li>Explain the solar system.</li>
+            <li>Best apps for learning languages.</li>
+            <li>How to paint a wall?</li>
+            <li>Tips for staying focused.</li>
+            <li>How to start coding?</li>
+            <li>Fun brain teasers.</li>
+            <li>Best snacks for studying.</li>
+            <li>How to improve memory?</li>
+            <li>Tips for healthy skin.</li>
+            <li>How to organize a desk?</li>
+            <li>Fun activities for kids.</li>
+            <li>How to make pasta sauce?</li>
+            <li>Best habits for productivity.</li>
+            <li>How to learn guitar fast?</li>
+            <li>Tips for mindful living.</li>
+            <li>Fun DIY projects.</li>
+            <li>How to grow plants indoors?</li>
+            <li>Best online courses.</li>
+            <li>How to write a poem?</li>
+            <li>Tips for better sleep.</li>
+            <li>How to meditate daily?</li>
+            <li>Fun facts about animals.</li>
+            <li>Best coding challenges online.</li>
+            <li>How to make smoothie?</li>
+            <li>Tips for reducing stress.</li>
+            <li>How to take good photos?</li>
+            <li>Fun language games.</li>
+            <li>Best free tools for designers.</li>
+            <li>How to clean a kitchen?</li>
+            <li>Tips for learning history.</li>
+            <li>How to write a story?</li>
+            <li>Fun weekend activities.</li>
+            <li>Best ways to relax.</li>
+            <li>How to make pizza dough?</li>
+            <li>Tips for time management.</li>
+            <li>How to draw a face?</li>
+            <li>Fun riddles for kids.</li>
+            <li>Best ways to stay fit.</li>
+            <li>How to organize files?</li>
+            <li>Tips for staying positive.</li>
+            <li>How to learn JavaScript?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="w-[80vw] bg-white flex flex-col px-5">
+        <!-- Top bar -->
+        <div class="mt-1">
+          <ul class="flex justify-between items-center">
+            <li
+              class="hover:bg-gray-300 rounded-xl px-3 py-1 flex items-center gap-1 cursor-pointer"
+            >
+              <span>ChatGPT</span>
+              <span class="text-xs"
+                ><i class="fa-solid fa-chevron-down"></i
+              ></span>
+            </li>
+            <li class="flex flex-col items-center">
+              <span class="text-xs">Saved memory full</span>
+              <span
+                class="bg-gray-300 rounded-full px-5 py-2 text-blue-800 text-sm font-semibold cursor-pointer"
+                >Upgrade to Go</span
+              >
+            </li>
+            <li class="cursor-pointer">
+              <i class="fa-regular fa-comment"></i>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Center content -->
+        <div
+          class="flex flex-col flex-1 justify-center items-center text-center space-y-10"
+        >
+          <div class="text-3xl font-semibold">
+            <h1>What can I help with?</h1>
+          </div>
+          <div
+            class="flex items-center p-4 gap-2 w-[50vw] bg-white border border-gray-200 rounded-full shadow-sm"
+          >
+            <i class="fa-solid fa-plus"></i>
+            <input
+              type="text"
+              class="outline-none w-full rounded-full"
+              placeholder="Ask anything"
+              aria-label="Ask anything"
+            />
+            <i class="fa-solid fa-microphone"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
